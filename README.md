@@ -39,6 +39,8 @@ Looking for the firewall side? See [fmc-ftd-labs](https://github.com/nizartuanku
 | [uc58-lose-the-primary-pan-and-keep-the-network-running](labs/uc58-lose-the-primary-pan-and-keep-the-network-running/) | Module 6 Lesson 6.8 | Back up the configuration, operational data and internal CA, then promote the secondary admin node and bring the original back as secondary |
 | [uc59-send-ise-authentication-events-to-the-siem](labs/uc59-send-ise-authentication-events-to-the-siem/) | Module 6 Lesson 6.9 | Create a remote logging target, map the logging categories to it and prove with a packet capture that passed and failed events arrive |
 | [uc60-map-the-design-to-the-right-ise-license-tier](labs/uc60-map-the-design-to-the-right-ise-license-tier/) | Module 6 Lesson 6.10 | List every planned feature, find its tier, compare with the licenses active on the deployment and test one feature on a single endpoint |
+| [uc61-share-ise-identity-with-cloud-security-through-pxgrid-cloud](labs/uc61-share-ise-identity-with-cloud-security-through-pxgrid-cloud/) | Module 7 Lesson 7.7 | Enable pxGrid Cloud on an on-prem ISE node, create the app instance and activate the identity source so cloud policy can use users and SGTs |
+| [uc62-run-the-same-firewall-policy-in-aws-and-azure](labs/uc62-run-the-same-firewall-policy-in-aws-and-azure/) | Module 7 Lesson 7.8 | Launch a virtual firewall from the marketplace, onboard it to the cloud-delivered management center and deploy the same access policy |
 
 ## Want more?
 
