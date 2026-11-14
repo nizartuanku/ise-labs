@@ -33,6 +33,9 @@ Looking for the firewall side? See [fmc-ftd-labs](https://github.com/nizartuanku
 | [uc15-add-a-second-factor-to-the-remote-access-vpn](labs/uc15-add-a-second-factor-to-the-remote-access-vpn/) | Module 3 Lesson 3.1 | Put a Duo Authentication Proxy between the firewall and the directory so a stolen password alone no longer opens the VPN |
 | [uc16-only-compliant-devices-get-vpn-access](labs/uc16-only-compliant-devices-get-vpn-access/) | Module 3 Lesson 3.2 | Start every VPN session restricted, assess the device with the Secure Client posture module and upgrade access with a CoA |
 | [uc17-vendor-vpn-access-that-expires-on-its-own](labs/uc17-vendor-vpn-access-that-expires-on-its-own/) | Module 3 Lesson 3.3 | Give vendors their own connection profile with session limits, a Duo policy and an access-hours window, and test each limit |
+| [uc18-let-entra-id-decide-who-connects-to-the-vpn](labs/uc18-let-entra-id-decide-who-connects-to-the-vpn/) | Module 3 Lesson 3.4 | Move VPN authentication to SAML with Entra ID, keep MFA central and let a claim pick the firewall group policy |
+| [uc19-split-the-vpn-tunnel-by-user-role](labs/uc19-split-the-vpn-tunnel-by-user-role/) | Module 3 Lesson 3.5 | Give each role its own group policy and split tunnel setting, map users at login and exclude cloud domains with dynamic split tunneling |
+| [uc20-stop-mfa-fatigue-with-verified-duo-push](labs/uc20-stop-mfa-fatigue-with-verified-duo-push/) | Module 3 Lesson 3.6 | Compare a plain push flood with Verified Duo Push, add risk-based controls and read the Authentication Log |
 
 ## Want more?
 
