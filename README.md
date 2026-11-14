@@ -36,6 +36,9 @@ Looking for the firewall side? See [fmc-ftd-labs](https://github.com/nizartuanku
 | [uc18-let-entra-id-decide-who-connects-to-the-vpn](labs/uc18-let-entra-id-decide-who-connects-to-the-vpn/) | Module 3 Lesson 3.4 | Move VPN authentication to SAML with Entra ID, keep MFA central and let a claim pick the firewall group policy |
 | [uc19-split-the-vpn-tunnel-by-user-role](labs/uc19-split-the-vpn-tunnel-by-user-role/) | Module 3 Lesson 3.5 | Give each role its own group policy and split tunnel setting, map users at login and exclude cloud domains with dynamic split tunneling |
 | [uc20-stop-mfa-fatigue-with-verified-duo-push](labs/uc20-stop-mfa-fatigue-with-verified-duo-push/) | Module 3 Lesson 3.6 | Compare a plain push flood with Verified Duo Push, add risk-based controls and read the Authentication Log |
+| [uc58-lose-the-primary-pan-and-keep-the-network-running](labs/uc58-lose-the-primary-pan-and-keep-the-network-running/) | Module 6 Lesson 6.8 | Back up the configuration, operational data and internal CA, then promote the secondary admin node and bring the original back as secondary |
+| [uc59-send-ise-authentication-events-to-the-siem](labs/uc59-send-ise-authentication-events-to-the-siem/) | Module 6 Lesson 6.9 | Create a remote logging target, map the logging categories to it and prove with a packet capture that passed and failed events arrive |
+| [uc60-map-the-design-to-the-right-ise-license-tier](labs/uc60-map-the-design-to-the-right-ise-license-tier/) | Module 6 Lesson 6.10 | List every planned feature, find its tier, compare with the licenses active on the deployment and test one feature on a single endpoint |
 
 ## Want more?
 
