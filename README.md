@@ -24,6 +24,12 @@ Looking for the firewall side? See [fmc-ftd-labs](https://github.com/nizartuanku
 | [uc06-byod-onboarding-for-personal-phones](labs/uc06-byod-onboarding-for-personal-phones/) | Module 1 Lesson 1.6 | Onboard a test phone through the BYOD portal, reconnect it with its own certificate and prove rule order decides whether it loops back to onboarding |
 | [uc07-sponsored-guest-with-automatic-expiry](labs/uc07-sponsored-guest-with-automatic-expiry/) | Module 1 Lesson 1.7 | Create a short-lived guest type, issue an account as a sponsor, watch it expire and see why a sponsor-specified start date can expire early |
 | [uc08-ip-phone-and-pc-on-one-port](labs/uc08-ip-phone-and-pc-on-one-port/) | Module 1 Lesson 1.8 | Configure multi-domain authentication, authorize the phone with the voice attribute and prove the phone is treated as a data device without it |
+| [uc09-firewall-rules-by-user-not-by-ip](labs/uc09-firewall-rules-by-user-not-by-ip/) | Module 2 Lesson 2.1 | Integrate ISE with the management center over pxGrid, build a passive identity policy and prove a user rule keeps matching after the IP address changes |
+| [uc10-finance-reaches-the-erp-and-nothing-else](labs/uc10-finance-reaches-the-erp-and-nothing-else/) | Module 2 Lesson 2.2 | Tag the finance team with an SGT, allow only the ERP destination tag and prove a broad IP rule above it breaks the policy |
+| [uc11-policy-that-follows-the-user-between-sites](labs/uc11-policy-that-follows-the-user-between-sites/) | Module 2 Lesson 2.3 | Move a test client to a new address and prove the same user and SGT rules match, then see how an unsubscribed topic leaves a stale mapping |
+| [uc12-compromised-host-auto-quarantine-from-a-firewall-event](labs/uc12-compromised-host-auto-quarantine-from-a-firewall-event/) | Module 2 Lesson 2.4 | Chain a correlation rule, the ISE ANC remediation, an ANC policy and an authorization rule so a test endpoint is quarantined by CoA |
+| [uc13-segment-servers-and-iot-without-re-addressing](labs/uc13-segment-servers-and-iot-without-re-addressing/) | Module 2 Lesson 2.5 | Put a camera and a server in one subnet, tag them differently, deny the pair in the egress matrix and the firewall and prove the tags before enforcing |
+| [uc14-contractors-captive-portal-or-ise-identity](labs/uc14-contractors-captive-portal-or-ise-identity/) | Module 2 Lesson 2.6 | Identify one client passively through ISE, serve a captive portal to an unknown laptop and design the fallback for unidentified non-web traffic |
 
 ## Want more?
 
