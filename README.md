@@ -30,6 +30,9 @@ Looking for the firewall side? See [fmc-ftd-labs](https://github.com/nizartuanku
 | [uc12-compromised-host-auto-quarantine-from-a-firewall-event](labs/uc12-compromised-host-auto-quarantine-from-a-firewall-event/) | Module 2 Lesson 2.4 | Chain a correlation rule, the ISE ANC remediation, an ANC policy and an authorization rule so a test endpoint is quarantined by CoA |
 | [uc13-segment-servers-and-iot-without-re-addressing](labs/uc13-segment-servers-and-iot-without-re-addressing/) | Module 2 Lesson 2.5 | Put a camera and a server in one subnet, tag them differently, deny the pair in the egress matrix and the firewall and prove the tags before enforcing |
 | [uc14-contractors-captive-portal-or-ise-identity](labs/uc14-contractors-captive-portal-or-ise-identity/) | Module 2 Lesson 2.6 | Identify one client passively through ISE, serve a captive portal to an unknown laptop and design the fallback for unidentified non-web traffic |
+| [uc15-add-a-second-factor-to-the-remote-access-vpn](labs/uc15-add-a-second-factor-to-the-remote-access-vpn/) | Module 3 Lesson 3.1 | Put a Duo Authentication Proxy between the firewall and the directory so a stolen password alone no longer opens the VPN |
+| [uc16-only-compliant-devices-get-vpn-access](labs/uc16-only-compliant-devices-get-vpn-access/) | Module 3 Lesson 3.2 | Start every VPN session restricted, assess the device with the Secure Client posture module and upgrade access with a CoA |
+| [uc17-vendor-vpn-access-that-expires-on-its-own](labs/uc17-vendor-vpn-access-that-expires-on-its-own/) | Module 3 Lesson 3.3 | Give vendors their own connection profile with session limits, a Duo policy and an access-hours window, and test each limit |
 
 ## Want more?
 
