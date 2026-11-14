@@ -1,0 +1,35 @@
+# ISE labs
+
+Hands-on lab outlines for the **Cisco ISE and Zero Trust Access** use-case series on the
+[Hexward Labs YouTube channel](https://www.youtube.com/@nizartuanku).
+
+Each lab is a self-contained folder for one real-world use case: goal, prerequisites,
+numbered steps, a verification checklist and troubleshooting notes. All environment-specific
+values are placeholders (for example `<ISE_PSN_FQDN>`), so nothing here contains real
+tenant data, addresses or secrets.
+
+> **Use a lab ISE and lab network devices (or a virtual lab), never production.**
+
+Looking for the firewall side? See [fmc-ftd-labs](https://github.com/nizartuanku/fmc-ftd-labs).
+
+## Labs
+
+| Lab | Lesson | Topic |
+|---|---|---|
+| [uc01-employees-in-guests-out](labs/uc01-employees-in-guests-out/) | Module 1 Lesson 1.1 | Return an employee authorization and a guest redirect on the same port or SSID and prove the guest cannot reach internal applications |
+| [uc02-profile-and-isolate-an-unknown-device](labs/uc02-profile-and-isolate-an-unknown-device/) | Module 1 Lesson 1.2 | Watch an endpoint move from Unknown to a profile, compare No CoA with Reauth and confirm the restricted authorization is applied |
+| [uc03-quarantine-and-remediate-a-noncompliant-laptop](labs/uc03-quarantine-and-remediate-a-noncompliant-laptop/) | Module 1 Lesson 1.3 | Build posture requirements and three authorization rules, fail a laptop, fix it and confirm the CoA releases it; then prove Unknown is a designed state |
+| [uc04-roll-out-8021x-without-lockouts](labs/uc04-roll-out-8021x-without-lockouts/) | Module 1 Lesson 1.4 | Move one lab port through monitor, low-impact and closed mode and watch a failing client go from passing, to limited, to blocked |
+| [uc05-contractor-limited-to-two-applications](labs/uc05-contractor-limited-to-two-applications/) | Module 1 Lesson 1.5 | Tag the contractor session in ISE, publish IP-to-SGT mappings over pxGrid and write firewall rules that allow only two destination SGTs |
+| [uc06-byod-onboarding-for-personal-phones](labs/uc06-byod-onboarding-for-personal-phones/) | Module 1 Lesson 1.6 | Onboard a test phone through the BYOD portal, reconnect it with its own certificate and prove rule order decides whether it loops back to onboarding |
+| [uc07-sponsored-guest-with-automatic-expiry](labs/uc07-sponsored-guest-with-automatic-expiry/) | Module 1 Lesson 1.7 | Create a short-lived guest type, issue an account as a sponsor, watch it expire and see why a sponsor-specified start date can expire early |
+| [uc08-ip-phone-and-pc-on-one-port](labs/uc08-ip-phone-and-pc-on-one-port/) | Module 1 Lesson 1.8 | Configure multi-domain authentication, authorize the phone with the voice attribute and prove the phone is treated as a data device without it |
+
+## Want more?
+
+These outlines are the free hands-on part. The full written lessons, self-check questions
+with answers and worked scenarios are in the
+[Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=readme&utm_campaign=ise_labs).
+
+---
+*Independent training by Hexward Labs; not affiliated with or endorsed by Cisco Systems.*
