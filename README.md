@@ -14,6 +14,8 @@ Looking for the firewall side? See [fmc-ftd-labs](https://github.com/nizartuanku
 
 ## Studying for 300-715 SISE?
 
+Start with the [300-715 exam checklist](EXAM-BLUEPRINT.md): every v1.2 exam topic mapped to a lab in this repository.
+
 1. Watch the free use-case series: [Cisco 300-715 SISE Study Series](https://www.youtube.com/playlist?list=PLA1JKX2CiVPk)
 2. Do the matching lab outline in this repository
 3. Want the complete notes, worked scenarios, checklists and quizzes in one guided path? See the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=readme&utm_campaign=ise_labs&utm_content=top)
