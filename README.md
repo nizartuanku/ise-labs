@@ -18,6 +18,8 @@ Start with the [300-715 exam checklist](EXAM-BLUEPRINT.md): every v1.2 exam topi
 
 Fixing a live issue instead? Search the [troubleshooting index](TROUBLESHOOTING.md): 75 symptoms with the likely cause and what to check, each linked to its lab.
 
+Wondering what the paid notes look like? Read a [free sample lesson](SAMPLE-LESSON.md) (1.4 rolling out 802.1X without lockouts), complete and unedited.
+
 1. Watch the free use-case series: [Cisco 300-715 SISE Study Series](https://www.youtube.com/playlist?list=PLA1JKX2CiVPk)
 2. Do the matching lab outline in this repository
 3. Want the complete notes, worked scenarios, checklists and quizzes in one guided path? See the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=readme&utm_campaign=ise_labs&utm_content=top)
@@ -57,6 +59,8 @@ Fixing a live issue instead? Search the [troubleshooting index](TROUBLESHOOTING.
 These outlines are the free hands-on part. The full written lessons, self-check questions
 with answers and worked scenarios are in the
 [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=readme&utm_campaign=ise_labs).
+
+Teach Cisco security or run a study group? The [Hexward Labs affiliate program](https://whop.com/nizar-tuanku/affiliates/) pays 20% on referred sales.
 
 ---
 *Independent training by Hexward Labs; not affiliated with or endorsed by Cisco Systems.*
