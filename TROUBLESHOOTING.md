@@ -5,6 +5,8 @@ read the likely cause, then open the lab to reproduce and verify the fix in a la
 
 **75 symptoms from 25 labs.** Use your browser's find (Ctrl+F) to search for the error or behavior you see.
 
+**Searchable version:** [hexwardlabs.com/troubleshooting](https://hexwardlabs.com/troubleshooting?src=github#ise) filters all 416 Cisco FTD, FMC and ISE symptoms as you type.
+
 ## Sections
 
 - [Network access: 802.1X, MAB, guest, BYOD, posture](#network-access-8021x-mab-guest-byod-posture)
