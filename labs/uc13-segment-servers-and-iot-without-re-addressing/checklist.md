@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] ISE live sessions show the assigned SGT for each endpoint.
-- [ ] SXP peers have the mappings.
-- [ ] Connection events show both source and destination SGT.
-- [ ] The camera is blocked from the server while sharing its subnet.
+The verification checklist for this lab is in lesson 2.5 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc13).
