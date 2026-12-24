@@ -1,7 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] `show managers` on the device shows the cloud-delivered management center.
-- [ ] The device appears in the Security Cloud Control inventory.
-- [ ] A policy deployed from the cloud-delivered management center applies to the cloud device.
+The verification checklist for this lab is in lesson 7.8 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc62).
