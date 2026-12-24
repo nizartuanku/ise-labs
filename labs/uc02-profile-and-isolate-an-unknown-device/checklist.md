@@ -1,9 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The endpoint shows its assigned profile in ISE.
-- [ ] Live Logs show a CoA right after profiling and the session received the restricted authorization.
-- [ ] The switch session shows the new VLAN or dACL.
-- [ ] The device can reach only what its group allows.
-- [ ] You can say which stage failed when a profile is Unknown (probes) and when access did not change (CoA).
+The verification checklist for this lab is in lesson 1.2 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc02).
