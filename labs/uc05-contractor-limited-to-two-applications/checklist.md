@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The contractor session in ISE shows the expected SGT.
-- [ ] Connection events in the management center show the source SGT on contractor traffic.
-- [ ] A request to a third application is blocked by the expected rule.
-- [ ] The SXP topic is subscribed, the deployment is full ISE (not ISE-PIC) and bindings are published on pxGrid.
+The verification checklist for this lab is in lesson 1.5 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc05).
