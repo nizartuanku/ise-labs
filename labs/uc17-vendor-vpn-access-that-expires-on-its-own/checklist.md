@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] A vendor session disconnects at the maximum connection time (watch the active session in the management center).
-- [ ] A second simultaneous login follows the configured limit.
-- [ ] Duo logs show MFA applied to the vendor group.
-- [ ] An off-hours login is refused.
+The verification checklist for this lab is in lesson 3.3 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc17).
