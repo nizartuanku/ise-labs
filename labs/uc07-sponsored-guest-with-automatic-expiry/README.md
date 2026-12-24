@@ -1,6 +1,6 @@
 # Lab: A sponsored guest that expires on its own
 
-Video series: coming soon on the [Hexward Labs channel](https://www.youtube.com/@nizartuanku).
+Video series: [Problem](https://youtu.be/9glOftDs9Xo) · [Design](https://youtu.be/QL9SyuA4dMk) · [Configure](https://youtu.be/VJda5Jfl4Lo) · [Verify & troubleshoot](https://youtu.be/7qKJc7cDy98)
 
 > **Use a lab ISE and lab network devices (or a virtual lab), never production.**
 

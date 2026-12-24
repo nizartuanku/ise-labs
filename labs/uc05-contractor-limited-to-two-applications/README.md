@@ -1,6 +1,6 @@
 # Lab: Limit a contractor to two applications with SGTs
 
-Video series: coming soon on the [Hexward Labs channel](https://www.youtube.com/@nizartuanku).
+Video series: [Problem](https://youtu.be/tBdcb9V12s0) · [Design](https://youtu.be/QreaKeuRWfA) · [Configure](https://youtu.be/IVsLD9-34JE) · [Verify & troubleshoot](https://youtu.be/TvaytEaBPXA)
 
 > **Use a lab ISE and lab network devices (or a virtual lab), never production.**
 
