@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| The guest received an internal address | The VLAN override is not being accepted | Check Allow AAA Override on the 9800 policy profile, reconnect the client and recheck the session |
-| The guest matches the employee rule | Rule order or an overly broad condition | Compare the matched rule in Live Logs and move the specific rule above the broad one |
-| No VLAN change at all | The profile does not return the three tunnel attributes | Open the profile and confirm the VLAN is set in common tasks |
-
----
-*Always confirm behavior against the guide for your exact ISE version.*
+The troubleshooting table for this lab is in lesson 1.1 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc01).
