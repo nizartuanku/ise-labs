@@ -1,7 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] A TCP Dump on ISE shows syslog packets to the SIEM.
-- [ ] The SIEM receives Passed Authentications events.
-- [ ] Failed Attempts events appear after a test login failure.
+The verification checklist for this lab is in lesson 6.9 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc59).
