@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| The phone onboards and then returns to the onboarding portal | The certificate exists but the policy does not use it yet | Check the authorization rule order: the rule using the certificate authentication profile must be above the redirect rule |
-| The portal never appears | The redirect or redirect ACL is missing or wrong | Check the authorization result and the redirect ACL on the controller |
-| The certificate is rejected | The policy set does not trust the issuing authority | Check the certificate authentication profile and the trusted certificates |
-
----
-*Always confirm behavior against the guide for your exact ISE version.*
+The troubleshooting table for this lab is in lesson 1.6 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc06).

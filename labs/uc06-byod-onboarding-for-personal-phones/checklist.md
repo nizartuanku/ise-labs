@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The device appears as registered with an issued certificate.
-- [ ] ISE live logs show certificate-based authentication on reconnect.
-- [ ] The user can see the device in the My Devices portal.
-- [ ] The onboarded-device rule sits above the catch-all redirect rule.
+The verification checklist for this lab is in lesson 1.6 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc06).
