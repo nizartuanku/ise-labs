@@ -1,6 +1,6 @@
 # Lab: An IP phone and a PC on one port
 
-Video series: coming soon on the [Hexward Labs channel](https://www.youtube.com/@nizartuanku).
+Video series: [Problem](https://youtu.be/K2WnRFUao4M) · [Design](https://youtu.be/793we6fT3yo) · [Configure](https://youtu.be/WNFgRpwUCW8) · [Verify & troubleshoot](https://youtu.be/C77doigEB1w)
 
 > **Use a lab ISE and lab network devices (or a virtual lab), never production.**
 

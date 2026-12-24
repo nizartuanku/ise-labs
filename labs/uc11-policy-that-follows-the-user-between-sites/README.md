@@ -1,6 +1,6 @@
 # Lab: Policy that follows the user between sites
 
-Video series: coming soon on the [Hexward Labs channel](https://www.youtube.com/@nizartuanku).
+Video series: [Problem](https://youtu.be/ZKli2GyOqxU) · [Design](https://youtu.be/rcrzQZyy0MM) · [Configure](https://youtu.be/JrC_cCK4or8) · [Verify & troubleshoot](https://youtu.be/kujYNMQRhw0)
 
 > **Use a lab ISE and lab network devices (or a virtual lab), never production.**
 

@@ -1,6 +1,6 @@
 # Lab: Segment servers and IoT without re-addressing
 
-Video series: coming soon on the [Hexward Labs channel](https://www.youtube.com/@nizartuanku).
+Video series: [Problem](https://youtu.be/Xfo-klQbEEQ) · [Design](https://youtu.be/nzkpO9WWLVk) · [Configure](https://youtu.be/MUujur1ZxGc) · [Verify & troubleshoot](https://youtu.be/54wNPhLzqSE)
 
 > **Use a lab ISE and lab network devices (or a virtual lab), never production.**
 
