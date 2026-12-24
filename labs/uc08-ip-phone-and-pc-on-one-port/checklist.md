@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The session output shows two sessions on the port, one in the VOICE domain and one in the DATA domain.
-- [ ] ISE live logs show the phone matching the voice profile.
-- [ ] The PC receives its data-domain authorization.
-- [ ] The port is configured for multi-domain host mode.
+The verification checklist for this lab is in lesson 1.8 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc08).
