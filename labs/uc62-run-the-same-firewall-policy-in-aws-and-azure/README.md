@@ -1,6 +1,6 @@
 # Lab: Run the same firewall policy in AWS and Azure
 
-Video series: coming soon on the [Hexward Labs channel](https://www.youtube.com/@nizartuanku).
+Video series: [Problem](https://youtu.be/wUnBO7Rs9cM) · [Design](https://youtu.be/LX1tPJBtD3Q) · [Configure](https://youtu.be/K3VuOqagDhM) · [Verify & troubleshoot](https://youtu.be/FuaKa7cnl0w)
 
 > **Use a lab ISE and lab network devices (or a virtual lab), never production.**
 

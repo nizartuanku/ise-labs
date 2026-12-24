@@ -1,6 +1,6 @@
 # Lab: Share ISE identity with cloud security through pxGrid Cloud
 
-Video series: coming soon on the [Hexward Labs channel](https://www.youtube.com/@nizartuanku).
+Video series: [Problem](https://youtu.be/xk66muGljIo) · [Design](https://youtu.be/4qRFoP9cfiU) · [Configure](https://youtu.be/NOXjZxdJIs4) · [Verify & troubleshoot](https://youtu.be/wiXt5FukRTA)
 
 > **Use a lab ISE and lab network devices (or a virtual lab), never production.**
 
