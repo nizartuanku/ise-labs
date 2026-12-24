@@ -1,7 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] Entra sign-in logs show the VPN application and the MFA result.
-- [ ] Management center active sessions (Analysis > Users > Active Sessions) show the user with the expected group policy.
-- [ ] A user without the application assignment is refused.
+The verification checklist for this lab is in lesson 3.4 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc18).
