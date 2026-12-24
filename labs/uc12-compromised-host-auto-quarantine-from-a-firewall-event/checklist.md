@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] ISE: the endpoint appears under the ANC policy (Operations > Adaptive Network Control > Endpoint Assignment).
-- [ ] ISE RADIUS Live Logs show a CoA and the authorization result changed to the restricted profile.
-- [ ] Switch: `show access-session interface <INTERFACE> details` shows the restricted dACL or VLAN after the CoA.
-- [ ] Management center: the correlation policy fired and the remediation status is successful.
+The verification checklist for this lab is in lesson 2.4 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc12).
