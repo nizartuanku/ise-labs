@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| The old IP still has her rights or the firewall enforces the old address | Session updates are not reaching the management center over pxGrid | Check that the pxGrid client is approved and the Session Directory topic is subscribed, then retest |
-| SGT conditions never match | SXP bindings are not published | Enable Publish SXP bindings on pxGrid |
-| The new address never appears in Active Sessions | The client did not re-authenticate | Check the session in ISE Live Logs |
-
----
-*Always confirm behavior against the guide for your exact ISE version.*
+The troubleshooting table for this lab is in lesson 2.3 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc11).
