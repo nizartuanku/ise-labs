@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] ISE live logs show the posture state change and the CoA.
-- [ ] The firewall applies the compliant authorization after the CoA.
-- [ ] A non-compliant test device stays restricted.
-- [ ] The redirect ACL hit counters increase while the session is in Unknown.
+The verification checklist for this lab is in lesson 3.2 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc16).
