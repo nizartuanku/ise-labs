@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] Backup history shows successful configuration and operational backups.
-- [ ] The secondary node shows as primary after promotion.
-- [ ] Policy changes are possible again from the promoted node.
-- [ ] After a restore, certificates issued by the internal CA still work.
+The verification checklist for this lab is in lesson 6.8 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc58).
