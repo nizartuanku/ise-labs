@@ -1,7 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The identity source shows as active in Security Cloud Control.
-- [ ] SGTs appear in Secure Access under Resources > Security Group Tags.
-- [ ] A test user's identity appears in cloud policy events.
+The verification checklist for this lab is in lesson 7.7 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc61).
