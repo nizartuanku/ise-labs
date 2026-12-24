@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] Licensing shows the tiers in use and their status.
-- [ ] The planned feature works on a test endpoint.
-- [ ] The device admin license count matches the PSNs running TACACS+.
-- [ ] Every virtual or cloud node has a VM license.
+The verification checklist for this lab is in lesson 6.10 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc60).
