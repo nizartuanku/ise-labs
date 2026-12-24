@@ -1,6 +1,6 @@
 # Lab: Only compliant devices get VPN access
 
-Video series: coming soon on the [Hexward Labs channel](https://www.youtube.com/@nizartuanku).
+Video series: [Problem](https://youtu.be/kOsXSJCuo4Q) · [Design](https://youtu.be/anjvDIgfrlg) · [Configure](https://youtu.be/WQK0TeO9oLo) · [Verify & troubleshoot](https://youtu.be/bXZu7fT4DJs)
 
 > **Use a lab ISE and lab network devices (or a virtual lab), never production.**
 

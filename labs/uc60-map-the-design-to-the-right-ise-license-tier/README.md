@@ -1,6 +1,6 @@
 # Lab: Map the design to the right ISE license tier
 
-Video series: coming soon on the [Hexward Labs channel](https://www.youtube.com/@nizartuanku).
+Video series: [Problem](https://youtu.be/OEuNAUl3YT4) · [Design](https://youtu.be/jUbRqMNXu0M) · [Configure](https://youtu.be/b2PfMOtuXOw) · [Verify & troubleshoot](https://youtu.be/PdAj5a6KuXA)
 
 > **Use a lab ISE and lab network devices (or a virtual lab), never production.**
 

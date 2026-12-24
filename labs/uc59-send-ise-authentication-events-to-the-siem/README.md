@@ -1,6 +1,6 @@
 # Lab: Send ISE authentication events to the SIEM
 
-Video series: coming soon on the [Hexward Labs channel](https://www.youtube.com/@nizartuanku).
+Video series: [Problem](https://youtu.be/CxzvnbUAGAg) · [Design](https://youtu.be/p3yHaOxjPTA)
 
 > **Use a lab ISE and lab network devices (or a virtual lab), never production.**
 
