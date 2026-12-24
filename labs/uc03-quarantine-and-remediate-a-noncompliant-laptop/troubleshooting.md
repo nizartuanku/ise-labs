@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| The laptop stays Unknown | Pre-posture access blocks traffic the agent needs | Check that the pre-posture authorization allows the ISE PSNs, DNS and DHCP |
-| Compliant but still limited | No CoA after the verdict or the Compliant rule does not match | Check Live Logs for the CoA and the rule order |
-| The requirement never runs | The posture policy does not apply to the endpoint | Check the policy conditions and the agent provisioning |
-
----
-*Always confirm behavior against the guide for your exact ISE version.*
+The troubleshooting table for this lab is in lesson 1.3 of the [Cisco ISE & Zero Trust Access Study Pack](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=ise-pack-uc03).
